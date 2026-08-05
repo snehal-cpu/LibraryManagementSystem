@@ -1,3 +1,5 @@
-1|Snehal Jagtap|Computer Engineering|2
-10|Snehal Jagtap|Computer|2
-11|Snehal Jagtap||2
+1|Rahul Sharma|Computer Engineering
+2|Priya Patel|Information Technology
+3|Amit Kumar|Electronics Engineering
+4|Sneha Joshi|Computer Engineering
+5|Rohan Deshmukh|Artificial Intelligence

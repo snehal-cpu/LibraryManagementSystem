@@ -1,16 +1,16 @@
-# 📚 Library Management System (C++)
+# 📚 Library Management System
 
-A console-based **Library Management System** developed in **C++** using **Object-Oriented Programming (OOP)** concepts and **file handling**. The application helps manage books, students, and library transactions through a user-friendly menu-driven interface.
+A console-based **Library Management System** developed in **C++** using **Object-Oriented Programming (OOP)** and **File Handling**. The system helps manage books, students, and library transactions through an easy-to-use menu-driven interface.
 
 ---
 
-## ✨ Features
+## 📌 Features
 
 ### 📖 Book Management
-- Add Book
+- Add New Book
 - View All Books
 - Search Book
-- Update Book
+- Update Book Details
 - Delete Book
 
 ### 👨‍🎓 Student Management
@@ -18,32 +18,32 @@ A console-based **Library Management System** developed in **C++** using **Objec
 - View Students
 - Search Student
 
-### 🔄 Transaction Management
+### 🔄 Library Transactions
 - Issue Book
 - Return Book
 - View Transaction History
 
-### 🔐 Admin Login
-- Username & Password Authentication
+### 🔐 Admin Authentication
+- Secure Login using Username & Password
 
-### 📊 Statistics Dashboard
+### 📊 Dashboard
 - Total Books
 - Available Books
 - Issued Books
 - Total Students
 - Total Transactions
 
-### 💾 File Handling
-- Permanent data storage using text files
-- Automatic loading of saved data
+### 💾 Data Persistence
+- Stores data using text files
+- Automatically loads saved data on startup
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠 Technologies Used
 
 - **Language:** C++
-- **Compiler:** MinGW (g++)
 - **IDE:** Visual Studio Code
+- **Compiler:** MinGW (g++)
 - **Concepts:**
   - Object-Oriented Programming (OOP)
   - File Handling
@@ -52,35 +52,34 @@ A console-based **Library Management System** developed in **C++** using **Objec
 
 ---
 
-## 📁 Project Structure
+## 📂 Project Structure
 
 ```text
 LibraryManagementSystem/
 │
 ├── main.cpp
-├── Book.h
 ├── Book.cpp
-├── Student.h
+├── Book.h
 ├── Student.cpp
-├── Transaction.h
+├── Student.h
 ├── Transaction.cpp
-├── Library.h
+├── Transaction.h
 ├── Library.cpp
-├── Login.h
+├── Library.h
 ├── Login.cpp
-├── DateHelper.h
+├── Login.h
 ├── DateHelper.cpp
+├── DateHelper.h
 │
 ├── books.txt
 ├── students.txt
 ├── transactions.txt
 │
 ├── screenshots/
-│   ├── login.png
-│   ├── dashboard.png
-│   ├── books.png
-│   ├── students.png
-│   ├── issue_book.png
+│   ├── Login.png
+│   ├── Dashboard.png
+│   ├── addBook.png
+│   ├── BookList.png
 │   └── statistics.png
 │
 └── README.md
@@ -94,7 +93,7 @@ LibraryManagementSystem/
 g++ main.cpp Book.cpp Student.cpp Transaction.cpp Library.cpp Login.cpp DateHelper.cpp -o LMS
 ```
 
-## ▶️ Run
+## ▶️ Run the Project
 
 ```bash
 .\LMS.exe
@@ -102,29 +101,39 @@ g++ main.cpp Book.cpp Student.cpp Transaction.cpp Library.cpp Login.cpp DateHelp
 
 ---
 
-## 📸 Screenshots
+# 📸 Screenshots
 
-### 🔐 Login
-![Login](screenshots/login.png)
+## 🔐 Login Screen
 
-### 🏠 Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Login](screenshots/Login.png)
 
-### 📚 Book Management
-![Books](screenshots/books.png)
+---
 
-### 👨‍🎓 Student Management
-![Students](screenshots/students.png)
+## 🏠 Dashboard
 
-### 📖 Issue Book
-![Issue Book](screenshots/issue_book.png)
+![Dashboard](screenshots/Dashboard.png)
 
-### 📊 Statistics Dashboard
+---
+
+## ➕ Add Book
+
+![Add Book](screenshots/addBook.png)
+
+---
+
+## 📚 Book List
+
+![Book List](screenshots/BookList.png)
+
+---
+
+## 📊 Statistics Dashboard
+
 ![Statistics](screenshots/statistics.png)
 
 ---
 
-## 🏗️ OOP Concepts Used
+## 🎯 OOP Concepts Used
 
 - Classes & Objects
 - Encapsulation
@@ -134,15 +143,15 @@ g++ main.cpp Book.cpp Student.cpp Transaction.cpp Library.cpp Login.cpp DateHelp
 
 ---
 
-## 💾 Data Storage
+## 💾 File Storage
 
-The application stores data in text files:
+The project stores all records using text files:
 
-- `books.txt`
-- `students.txt`
-- `transactions.txt`
+- 📘 `books.txt`
+- 👨‍🎓 `students.txt`
+- 📑 `transactions.txt`
 
-Data is automatically loaded when the application starts and saved after every update.
+This ensures that data is retained even after the application is closed.
 
 ---
 
@@ -150,23 +159,25 @@ Data is automatically loaded when the application starts and saved after every u
 
 - Fine Calculation
 - Automatic Due Date
-- Search by Book Title & Author
+- Search by Title & Author
 - Student Login
-- Change Admin Password
 - Database Integration (MySQL/SQLite)
 - GUI Version using Qt
+- Barcode Scanner
+- Email Notifications
 
 ---
 
-## 🎯 Learning Outcomes
+## 🎓 Learning Outcomes
 
 This project demonstrates:
 
-- Object-Oriented Programming in C++
-- File Handling
+- Object-Oriented Programming (OOP)
+- File Handling in C++
 - Data Persistence
+- Modular Programming
 - Menu-Driven Application Development
-- Modular Software Design
+- Problem Solving using C++
 
 ---
 
@@ -174,8 +185,13 @@ This project demonstrates:
 
 **Snehal Jagtap**
 
+- GitHub: *(Add your GitHub profile link here)*
+- LinkedIn: *(Add your LinkedIn profile link here)*
+
 ---
 
-## ⭐ Support
+## ⭐ Show Your Support
 
-If you found this project useful, consider giving it a **⭐ Star** on GitHub!
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub!
+
+Thank you for visiting this repository.

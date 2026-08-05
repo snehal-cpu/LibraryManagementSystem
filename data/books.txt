@@ -1,1 +1,5 @@
-101|C++ basics|A.R.Joshi|Programming|0
+101|C++ Programming|Bjarne Stroustrup|Programming|0
+102|Data Structures|Mark Allen Weiss|Computer Science|1
+103|Clean Code|Robert C. Martin|Software Engineering|0
+104|Operating System Concepts|Abraham Silberschatz|Operating System|0
+105|Database System Concepts|Henry F. Korth|Database|1
