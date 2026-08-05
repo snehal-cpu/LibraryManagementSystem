@@ -115,17 +115,7 @@ g++ main.cpp Book.cpp Student.cpp Transaction.cpp Library.cpp Login.cpp DateHelp
 
 ---
 
-## ➕ Add Book
 
-![Add Book](screenshots/addBook.png)
-
----
-
-## 📚 Book List
-
-![Book List](screenshots/BookList.png)
-
----
 
 ## 📊 Statistics Dashboard
 
