@@ -15,7 +15,7 @@ private:
     int year;
 
 public:
-    Student();
+    Student();  //constructor
     Student(int id, string name, string department, int year);
 
     void inputStudent();
